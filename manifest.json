@@ -1,0 +1,10 @@
+{
+  "name": "偷偷變強中 1.0｜國小・國高中職免費讀書計畫",
+  "short_name": "偷偷變強中",
+  "description": "免費無廣告台灣國小、國中、高中職通用讀書計畫網頁，內建段考與 116 會考、學測、統測倒數、立體聲專注番茄鐘與打卡圖卡。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFBF2",
+  "theme_color": "#4F46E5",
+  "lang": "zh-Hant-TW"
+}

@@ -1195,6 +1195,34 @@
         </div>
     </div>
 
+    <!-- 彈窗：編輯考試日期／名稱／範圍補充 -->
+    <div id="exam-edit-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4">
+        <div class="modal-box bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl space-y-4">
+            <div class="flex items-center justify-between">
+                <h3 class="text-base font-black text-slate-900">✏️ 修改考試日期與範圍補充</h3>
+                <button type="button" onclick="closeModal('exam-edit-modal')" class="text-slate-400 hover:text-slate-700 font-black" aria-label="關閉">✕</button>
+            </div>
+            <div class="space-y-3 text-xs">
+                <div class="space-y-1">
+                    <label for="edit-exam-name" class="font-black text-slate-700">考試名稱</label>
+                    <input id="edit-exam-name" type="text" maxlength="40" placeholder="例如：第一次段考、模擬考" class="w-full px-3.5 py-2.5 rounded-xl border-2 border-slate-200 focus:border-indigo-500 focus:outline-none text-sm font-bold text-slate-900">
+                </div>
+                <div class="space-y-1">
+                    <label for="edit-exam-date" class="font-black text-slate-700">考試日期</label>
+                    <input id="edit-exam-date" type="date" class="w-full px-3.5 py-2.5 rounded-xl border-2 border-slate-200 focus:border-indigo-500 focus:outline-none text-sm font-bold text-slate-900">
+                </div>
+                <div class="space-y-1">
+                    <label for="edit-exam-scope" class="font-black text-slate-700">考試範圍／補充備註（可自由補充）</label>
+                    <textarea id="edit-exam-scope" rows="3" maxlength="200" placeholder="例如：數學第1~3單元、英文L1-L3、記得帶2B鉛筆..." class="w-full px-3.5 py-2.5 rounded-xl border-2 border-slate-200 focus:border-indigo-500 focus:outline-none text-xs font-bold text-slate-800 resize-none"></textarea>
+                </div>
+            </div>
+            <div class="flex items-center justify-end gap-2 pt-2">
+                <button type="button" onclick="closeModal('exam-edit-modal')" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs">取消</button>
+                <button type="button" onclick="saveExamEdit()" class="px-5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-black text-xs shadow-sm">💾 儲存修改</button>
+            </div>
+        </div>
+    </div>
+
     <!-- ========================================== -->
     <!-- 彈窗 10：手機加入主畫面＆跳出內建瀏覽器教學 -->
     <!-- ========================================== -->
@@ -1799,6 +1827,10 @@
                 document.getElementById('main-exam-name').textContent = upcomingOfficial.name;
                 document.getElementById('main-exam-date-label').textContent = upcomingOfficial.date.replace(/-/g, '/');
                 document.getElementById('main-countdown-days').textContent = days >= 0 ? days : 0;
+            } else {
+                document.getElementById('main-exam-name').textContent = '尚未設定考試目標';
+                document.getElementById('main-exam-date-label').textContent = '點下方新增考試';
+                document.getElementById('main-countdown-days').textContent = '--';
             }
 
             const nextSub = sorted.find(e => e.type !== 'official' && calcDaysUntil(e.date) >= 0);
@@ -2201,11 +2233,14 @@
                                 </div>
                                 ${ex.scope ? `<div class="text-xs text-slate-500 mt-0.5">範圍：${escapeHtml(ex.scope)}</div>` : ''}
                             </div>
-                            <div class="flex items-center gap-1.5 shrink-0">
+                            <div class="flex flex-wrap items-center gap-1.5 shrink-0">
+                                <button type="button" onclick="openExamEditModal('${ex.id}')" class="px-2.5 py-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 font-bold text-xs transition">
+                                    ✏️ 編輯
+                                </button>
                                 <button type="button" onclick="openExamScoreModal('${ex.id}')" class="px-3 py-1.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-black text-xs shadow-sm transition">
                                     💯 ${hasScore ? '修改成績' : '填寫成績'}
                                 </button>
-                                ${ex.type !== 'official' ? `<button type="button" onclick="deleteExam('${ex.id}')" class="px-2.5 py-1.5 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-600 font-bold text-xs transition">刪除</button>` : ''}
+                                <button type="button" onclick="deleteExam('${ex.id}')" class="px-2.5 py-1.5 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-600 font-bold text-xs transition">刪除</button>
                             </div>
                         </div>
                         ${scoreSummary}
@@ -2214,13 +2249,46 @@
             }).join('');
         }
 
+        let editingExamInfoId = null;
+
+        function openExamEditModal(examId) {
+            const ex = state.exams.find(e => e.id === examId);
+            if (!ex) return;
+            editingExamInfoId = examId;
+            document.getElementById('edit-exam-name').value = ex.name || '';
+            document.getElementById('edit-exam-date').value = ex.date || '';
+            document.getElementById('edit-exam-scope').value = ex.scope || '';
+            openModal('exam-edit-modal');
+        }
+
+        function saveExamEdit() {
+            const ex = state.exams.find(e => e.id === editingExamInfoId);
+            if (!ex) return;
+            const newName = document.getElementById('edit-exam-name').value.trim();
+            const newDate = document.getElementById('edit-exam-date').value;
+            const newScope = document.getElementById('edit-exam-scope').value.trim();
+            if (!newName || !newDate) {
+                showToast('⚠️ 請填寫完整的考試名稱與日期喔！');
+                return;
+            }
+            ex.name = newName;
+            ex.date = newDate;
+            ex.scope = newScope;
+            saveState();
+            closeModal('exam-edit-modal');
+            renderCalendarList();
+            updateCountdowns();
+            renderScoreWall();
+            showToast('✅ 已更新考試日期與補充內容！');
+        }
+
         function deleteExam(examId) {
             state.exams = state.exams.filter(e => e.id !== examId);
             saveState();
             renderCalendarList();
             updateCountdowns();
             renderScoreWall();
-            showToast('🗑️ 已刪除該場考試');
+            showToast('🗑️ 已刪除該場考試（需要時可點上方「重載官方大考」還原）');
         }
 
         function openExamScoreModal(examId) {

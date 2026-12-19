@@ -3,36 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>偷偷變強中 1.0｜國小・國高中職讀書計畫＆116會考學測統測倒數</title>
+    <title>偷偷變強中｜116會考・學測・統測倒數＆免費讀書計畫</title>
+
+    <!-- ========================================== -->
+    <!-- Google 代碼 (GA4 / Google Tag: GTM-WLTRDD63) -->
+    <!-- ========================================== -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WLTRDD63"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        window.trackGAEvent = function (eventName, params) {
+            try {
+                if (typeof window.gtag === 'function') {
+                    window.gtag('event', eventName, params || {});
+                }
+            } catch (e) {}
+        };
+    </script>
 
     <!-- ========================================== -->
     <!-- Google 搜尋引擎最佳化 (SEO) 與結構化資料設定 -->
     <!-- ========================================== -->
-    <meta name="description" content="免費無廣告台灣國小、國中、高中職通用讀書計畫網頁！支援小一到高三，內建國小期中期末考與116會考、學測、分科、統測倒數，每日勾選科目賺XP、高音質番茄鐘雨聲海浪鋼琴與打卡圖卡。">
-    <meta name="keywords" content="國小讀書計畫,小學生讀書計畫,116會考倒數,116學測倒數,116高中英聽,116統測倒數,國中讀書計畫,高中讀書計畫,段考行事曆,線上番茄鐘,免費讀書網頁,偷偷變強中">
+    <meta name="description" content="免費無廣告台灣國高中職讀書計畫網頁！自動匯入116會考、學測、分科與統測倒數，一次排入段考行事曆、每日勾選科目賺XP、番茄鐘雨聲白噪音、分科登記成績與打卡圖卡。">
+    <meta name="keywords" content="116會考倒數,116學測倒數,116高中英聽,116統測倒數,國中讀書計畫,高中讀書計畫,段考行事曆,線上番茄鐘,免費讀書網頁,偷偷變強中">
     <meta name="robots" content="index, follow, max-image-preview:large">
-    <meta name="author" content="偷偷變強中 1.0">
-    <!-- Google Search Console 驗證碼（購買網域後貼上並取消註解） -->
-    <!-- <meta name="google-site-verification" content="YOUR_GSC_VERIFICATION_CODE"> -->
-
-    <!-- 靜態 Canonical 與 og:url（讓 Threads / Facebook / LINE / Google 爬蟲不跑 JS 也能正確讀取） -->
+    <meta name="author" content="偷偷變強中">
     <link rel="canonical" href="https://studylevelup.com/">
-    <link rel="manifest" href="/manifest.json">
-
-    <!-- 動態同步 Canonical 與 og:url（若更換網域時自動對齊） -->
-    <script>
-        (function () {
-            try {
-                if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
-                    var cleanUrl = window.location.origin + window.location.pathname;
-                    var link = document.querySelector('link[rel="canonical"]');
-                    if (link) link.href = cleanUrl;
-                    var ogUrl = document.querySelector('meta[property="og:url"]');
-                    if (ogUrl) ogUrl.setAttribute('content', cleanUrl);
-                }
-            } catch (e) {}
-        })();
-    </script>
+    <meta property="og:url" content="https://studylevelup.com/">
 
     <!-- 內嵌 SVG 網頁圖示 (Favicon & Apple Touch Icon) -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2224%22 fill=%22%234F46E5%22/><text x=%2250%25%22 y=%2254%25%22 dominant-baseline=%22central%22 text-anchor=%22middle%22 font-size=%2264%22>🤫</text></svg>">
@@ -45,9 +43,10 @@
         "@graph": [
             {
                 "@type": "WebApplication",
-                "name": "偷偷變強中 1.0",
-                "alternateName": "國小國高中通用遊戲化讀書計畫",
-                "description": "專為台灣國小、國中與高中職生打造的免費無廣告遊戲化讀書計畫網頁，內建國小期中期末考與 116 會考、學測、分科、統測倒數、段考批次行事曆、立體聲番茄鐘音效、成績檢討牆與打卡圖卡。",
+                "name": "偷偷變強中",
+                "url": "https://studylevelup.com/",
+                "alternateName": "國高中通用遊戲化讀書計畫",
+                "description": "專為台灣國高中職生打造的免費無廣告遊戲化讀書計畫網頁，內建 116 會考、學測、分科與統測倒數、段考批次行事曆、番茄鐘白噪音、成績檢討牆與打卡圖卡。",
                 "applicationCategory": "EducationalApplication",
                 "operatingSystem": "Web, iOS, Android",
                 "inLanguage": "zh-Hant-TW",
@@ -71,7 +70,7 @@
                     },
                     {
                         "@type": "Question",
-                        "name": "《偷偷變強中 1.0》需要註冊帳號或付費嗎？",
+                        "name": "《偷偷變強中》需要註冊帳號或付費嗎？",
                         "acceptedAnswer": {
                             "@type": "Answer",
                             "text": "完全免費、無廣告且免註冊帳號，不收集真實姓名、電話或 Email。所有讀書進度、段考行事曆與成績紀錄皆儲存在瀏覽器本機，並支援加入手機主畫面當作 App 使用。"
@@ -92,23 +91,22 @@
     </script>
 
     <!-- Open Graph (OG) 與 Twitter Card -->
-    <meta property="og:url" content="https://studylevelup.com/">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="zh_TW">
-    <meta property="og:site_name" content="偷偷變強中 1.0">
-    <meta property="og:title" content="偷偷變強中 1.0｜116會考・學測・統測倒數＆免費讀書計畫">
-    <meta property="og:description" content="自動匯入 116 會考／學測／統測倒數！一次排入段考行事曆、每日勾選科目賺 XP、專注番茄鐘＋立體雨聲海浪，還能登記成績檢討與一鍵出打卡圖卡！">
+    <meta property="og:site_name" content="偷偷變強中">
+    <meta property="og:title" content="🤫 偷偷變強中｜116會考・學測・統測倒數＆免費讀書計畫">
+    <meta property="og:description" content="自動匯入 116 會考／學測／統測倒數！一次排入段考行事曆、每日勾選科目賺 XP、專注番茄鐘＋白噪音，還能登記成績檢討與一鍵出打卡圖卡！">
     <meta property="og:image" content="https://studylevelup.com/og-cover.png">
-    <meta property="og:image:type" content="image/png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="偷偷變強中 1.0 國高中免費遊戲化讀書計畫介面預覽">
+    <meta property="og:image:alt" content="偷偷變強中 國高中免費遊戲化讀書計畫介面預覽">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="偷偷變強中 1.0｜116會考・學測・統測倒數＆免費讀書計畫">
-    <meta name="twitter:description" content="自動匯入 116 會考／學測／統測倒數！一次排入段考行事曆、每日勾選科目賺 XP、專注番茄鐘＋立體雨聲海浪，還能登記成績檢討與一鍵出打卡圖卡！">
+    <meta name="twitter:title" content="🤫 偷偷變強中｜116會考・學測・統測倒數＆免費讀書計畫">
+    <meta name="twitter:description" content="自動匯入 116 會考／學測／統測倒數！一次排入段考行事曆、每日勾選科目賺 XP、專注番茄鐘＋白噪音，還能登記成績檢討與一鍵出打卡圖卡！">
     <meta name="twitter:image" content="https://studylevelup.com/og-cover.png">
 
     <!-- 手機「加入主畫面」PWA 友善設定 -->
+    <link rel="manifest" href="/manifest.json">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -309,7 +307,7 @@
 
     <noscript>
         <div class="bg-amber-100 text-amber-900 text-center text-sm font-bold p-3 border-b border-amber-300">
-            ⚠️ 請開啟瀏覽器的 JavaScript 功能，以完整使用《偷偷變強中 1.0》互動讀書計畫、116 大考倒數與專注番茄鐘。
+            ⚠️ 請開啟瀏覽器的 JavaScript 功能，以完整使用《偷偷變強中》互動讀書計畫、116 大考倒數與專注番茄鐘。
         </div>
     </noscript>
 
@@ -348,61 +346,61 @@
         <div class="max-w-6xl mx-auto px-3 sm:px-4 py-2.5 flex items-center justify-between gap-2">
             <!-- 品牌標題 -->
             <div class="flex items-center gap-2 min-w-0">
-                <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-2xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white flex items-center justify-center text-base sm:text-lg shadow-md shrink-0">
+                <div class="w-9 h-9 rounded-2xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white flex items-center justify-center text-lg shadow-md shrink-0">
                     🤫
                 </div>
                 <div class="min-w-0">
-                    <div class="flex items-center gap-1">
-                        <h1 class="text-sm sm:text-base font-black tracking-tight whitespace-nowrap">偷偷變強中</h1>
+                    <div class="flex items-center gap-1.5">
+                        <h1 class="text-sm sm:text-base font-black tracking-tight truncate">偷偷變強中</h1>
                         <span class="px-1.5 py-0.5 rounded-md bg-indigo-100 text-indigo-700 text-[10px] font-black shrink-0">v1.0</span>
                     </div>
-                    <p class="text-[11px] text-slate-500 truncate hidden sm:block">國小・國高中職通用・段考與 116 大考倒數讀書計畫</p>
+                    <p class="text-[11px] text-slate-500 truncate hidden sm:block">國高中通用・116 大考倒數與遊戲化讀書計畫</p>
                 </div>
             </div>
 
             <!-- 快捷功能按鈕 -->
             <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
-                <button type="button" onclick="openReportCardModal()" class="flex items-center gap-1 px-2 sm:px-2.5 py-1.5 sm:py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs shadow-sm transition active:scale-95" title="生成今日打卡戰報圖卡" aria-label="生成今日打卡戰報圖卡">
+                <button type="button" onclick="openReportCardModal()" class="flex items-center gap-1 px-2.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs shadow-sm transition active:scale-95" title="生成今日打卡戰報圖卡" aria-label="生成今日打卡戰報圖卡">
                     <span>📸</span>
                     <span class="hidden sm:inline">打卡圖卡</span>
                 </button>
-                <button type="button" onclick="openSyncModal()" class="flex items-center gap-1 px-2 sm:px-2.5 py-1.5 sm:py-2 rounded-xl bg-sky-50 hover:bg-sky-100 text-sky-700 font-bold text-xs transition active:scale-95 border border-sky-200" title="存檔備份與換機還原" aria-label="存檔備份與換機還原">
+                <button type="button" onclick="openSyncModal()" class="flex items-center gap-1 px-2.5 py-2 rounded-xl bg-sky-50 hover:bg-sky-100 text-sky-700 font-bold text-xs transition active:scale-95 border border-sky-200" title="存檔備份與換機還原" aria-label="存檔備份與換機還原">
                     <span>💾</span>
                     <span class="hidden md:inline">備份</span>
                 </button>
-                <button type="button" onclick="openInstallGuideModal()" class="flex items-center gap-1 px-2 sm:px-2.5 py-1.5 sm:py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-700 font-bold text-xs transition active:scale-95 border border-emerald-200" title="手機安裝成 App 教學" aria-label="手機安裝成 App 教學">
+                <button type="button" onclick="openInstallGuideModal()" class="flex items-center gap-1 px-2.5 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-700 font-bold text-xs transition active:scale-95 border border-emerald-200" title="手機安裝成 App 教學" aria-label="手機安裝成 App 教學">
                     <span>📲</span>
                     <span class="hidden lg:inline">安裝教學</span>
                 </button>
-                <button type="button" onclick="openThemeModal()" class="flex items-center gap-1 px-2 sm:px-2.5 py-1.5 sm:py-2 rounded-xl bg-purple-50 hover:bg-purple-100 text-purple-700 font-bold text-xs transition active:scale-95 border border-purple-200" title="切換畫面風格主題" aria-label="切換畫面風格主題">
+                <button type="button" onclick="openThemeModal()" class="flex items-center gap-1 px-2.5 py-2 rounded-xl bg-purple-50 hover:bg-purple-100 text-purple-700 font-bold text-xs transition active:scale-95 border border-purple-200" title="切換畫面風格主題" aria-label="切換畫面風格主題">
                     <span id="header-theme-icon">🎨</span>
                     <span class="hidden sm:inline">換風格</span>
                 </button>
-                <button id="sound-toggle-btn" type="button" onclick="toggleSound()" class="p-1.5 sm:p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 transition active:scale-95 text-sm" title="切換音效" aria-label="切換互動音效">
+                <button id="sound-toggle-btn" type="button" onclick="toggleSound()" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 transition active:scale-95 text-sm" title="切換音效" aria-label="切換互動音效">
                     🔊
                 </button>
             </div>
         </div>
 
-        <!-- 主分頁導覽列（手機 3x2 完整顯示不裁切，桌機橫排） -->
+        <!-- 主分頁導覽列 -->
         <div class="max-w-6xl mx-auto px-3 sm:px-4 pb-2.5">
-            <nav aria-label="主功能分頁導覽" class="grid grid-cols-3 sm:flex items-center gap-1 sm:gap-1.5 bg-slate-100/90 p-1.5 rounded-2xl">
-                <button id="nav-tasks" type="button" onclick="switchMainTab('tasks')" class="nav-tab-btn active sm:flex-1 px-2 sm:px-3 py-2 rounded-xl text-[11px] sm:text-xs font-black text-slate-600 transition whitespace-nowrap text-center">
+            <nav aria-label="主功能分頁導覽" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar bg-slate-100/90 p-1.5 rounded-2xl">
+                <button id="nav-tasks" type="button" onclick="switchMainTab('tasks')" class="nav-tab-btn active flex-1 min-w-[82px] px-3 py-2 rounded-xl text-xs font-black text-slate-600 transition whitespace-nowrap">
                     ✅ 今日任務
                 </button>
-                <button id="nav-calendar" type="button" onclick="switchMainTab('calendar')" class="nav-tab-btn sm:flex-1 px-2 sm:px-3 py-2 rounded-xl text-[11px] sm:text-xs font-black text-slate-600 transition whitespace-nowrap text-center">
+                <button id="nav-calendar" type="button" onclick="switchMainTab('calendar')" class="nav-tab-btn flex-1 min-w-[88px] px-3 py-2 rounded-xl text-xs font-black text-slate-600 transition whitespace-nowrap">
                     📅 考試行事曆
                 </button>
-                <button id="nav-timer" type="button" onclick="switchMainTab('timer')" class="nav-tab-btn sm:flex-1 px-2 sm:px-3 py-2 rounded-xl text-[11px] sm:text-xs font-black text-slate-600 transition whitespace-nowrap text-center">
+                <button id="nav-timer" type="button" onclick="switchMainTab('timer')" class="nav-tab-btn flex-1 min-w-[82px] px-3 py-2 rounded-xl text-xs font-black text-slate-600 transition whitespace-nowrap">
                     ⏱️ 專注計時
                 </button>
-                <button id="nav-squad" type="button" onclick="switchMainTab('squad')" class="nav-tab-btn sm:flex-1 px-2 sm:px-3 py-2 rounded-xl text-[11px] sm:text-xs font-black text-slate-600 transition whitespace-nowrap text-center">
+                <button id="nav-squad" type="button" onclick="switchMainTab('squad')" class="nav-tab-btn flex-1 min-w-[82px] px-3 py-2 rounded-xl text-xs font-black text-slate-600 transition whitespace-nowrap">
                     🤝 讀書小隊
                 </button>
-                <button id="nav-shop" type="button" onclick="switchMainTab('shop')" class="nav-tab-btn sm:flex-1 px-2 sm:px-3 py-2 rounded-xl text-[11px] sm:text-xs font-black text-slate-600 transition whitespace-nowrap text-center">
+                <button id="nav-shop" type="button" onclick="switchMainTab('shop')" class="nav-tab-btn flex-1 min-w-[82px] px-3 py-2 rounded-xl text-xs font-black text-slate-600 transition whitespace-nowrap">
                     🎁 獎勵商店
                 </button>
-                <button id="nav-stats" type="button" onclick="switchMainTab('stats')" class="nav-tab-btn sm:flex-1 px-2 sm:px-3 py-2 rounded-xl text-[11px] sm:text-xs font-black text-slate-600 transition whitespace-nowrap text-center">
+                <button id="nav-stats" type="button" onclick="switchMainTab('stats')" class="nav-tab-btn flex-1 min-w-[82px] px-3 py-2 rounded-xl text-xs font-black text-slate-600 transition whitespace-nowrap">
                     📊 數據統計
                 </button>
             </nav>
@@ -446,7 +444,7 @@
                         </div>
                     </div>
                     <div class="flex items-center gap-2 shrink-0">
-                        <button id="next-sub-exam-days" type="button" onclick="switchMainTab('calendar')" class="px-2.5 py-1 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs transition active:scale-95 cursor-pointer">去排程</button>
+                        <span id="next-sub-exam-days" class="px-2.5 py-1 rounded-xl bg-amber-400 text-slate-950 font-black text-xs">去排程</span>
                         <button type="button" onclick="switchMainTab('calendar')" class="px-2.5 py-1 rounded-xl bg-white/20 hover:bg-white/30 text-white font-bold text-xs transition">
                             📅 管理
                         </button>
@@ -666,14 +664,13 @@
                     </button>
                 </div>
 
-                <!-- 免網路高音質專注音效面板 -->
+                <!-- 免網路白噪音面板 -->
                 <div class="pt-4 border-t border-slate-100 space-y-3">
-                    <div class="text-xs font-black text-slate-500">🎧 免開 YT 高音質立體聲專注音效（離線合成無雜訊，不怕分心滑影片）</div>
+                    <div class="text-xs font-black text-slate-500">🎧 免開 YT 內建白噪音（不用連網也能放，不怕分心滑影片）</div>
                     <div class="flex flex-wrap items-center justify-center gap-2">
                         <button id="btn-amb-off" type="button" onclick="setAmbientSound('off')" class="px-3.5 py-2 rounded-xl bg-indigo-600 text-white text-xs font-black transition">🔇 靜音</button>
-                        <button id="btn-amb-rain" type="button" onclick="setAmbientSound('rain')" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-black transition">🌧️ 療癒細雨</button>
-                        <button id="btn-amb-pink" type="button" onclick="setAmbientSound('pink')" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-black transition">🌊 溫柔海浪</button>
-                        <button id="btn-amb-lofi" type="button" onclick="setAmbientSound('lofi')" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-black transition">🎹 深夜讀書鋼琴</button>
+                        <button id="btn-amb-rain" type="button" onclick="setAmbientSound('rain')" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-black transition">🌧️ 下雨白噪音</button>
+                        <button id="btn-amb-pink" type="button" onclick="setAmbientSound('pink')" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-black transition">🌊 柔和粉紅雜訊</button>
                     </div>
                     <div id="ambient-volume-wrap" class="hidden max-w-xs mx-auto flex items-center gap-2 text-xs font-bold text-slate-500">
                         <span>🔈 音量</span>
@@ -826,7 +823,7 @@
             <span>•</span>
             <button type="button" onclick="openSyncModal()" class="hover:text-indigo-500 font-bold transition">💾 離線備份還原</button>
         </div>
-        <p class="text-[11px]">偷偷變強中 1.0｜免費無廣告・純本機儲存・台灣國小到高中職通用讀書計畫</p>
+        <p class="text-[11px]">偷偷變強中｜免費無廣告・純本機儲存・台灣國高中職通用讀書計畫</p>
     </footer>
 
     <!-- ========================================== -->
@@ -836,15 +833,14 @@
         <div class="modal-box bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl space-y-4 my-auto">
             <div class="text-center space-y-1">
                 <div class="text-3xl">🤫</div>
-                <h3 class="text-lg font-black text-slate-900">歡迎來到《偷偷變強中 1.0》</h3>
-                <p class="text-xs text-slate-500">支援國小到高中職！選好組別與暱稱，自動匯入考試倒數與專屬科目！</p>
+                <h3 class="text-lg font-black text-slate-900">歡迎來到《偷偷變強中》</h3>
+                <p class="text-xs text-slate-500">選好組別與暱稱，系統將自動匯入 116 官方大考倒數！</p>
             </div>
 
             <!-- 組別選擇 -->
             <div class="space-y-1.5">
                 <label class="text-xs font-black text-slate-700">1. 選擇你的學習階段</label>
-                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
-                    <button id="track-btn-elementary" type="button" onclick="selectModalTrack('elementary')" class="p-2.5 rounded-2xl border-2 border-slate-200 bg-white text-slate-700 font-black text-xs transition">🖍️ 國小組</button>
+                <div class="grid grid-cols-3 gap-2">
                     <button id="track-btn-junior" type="button" onclick="selectModalTrack('junior')" class="p-2.5 rounded-2xl border-2 border-indigo-600 bg-indigo-50 text-indigo-800 font-black text-xs transition">🎒 國中組</button>
                     <button id="track-btn-senior" type="button" onclick="selectModalTrack('senior')" class="p-2.5 rounded-2xl border-2 border-slate-200 bg-white text-slate-700 font-black text-xs transition">🎓 高中組</button>
                     <button id="track-btn-vocational" type="button" onclick="selectModalTrack('vocational')" class="p-2.5 rounded-2xl border-2 border-slate-200 bg-white text-slate-700 font-black text-xs transition">🛠️ 高職組</button>
@@ -1147,7 +1143,7 @@
                 <button type="button" onclick="closeModal('privacy-modal')" class="text-slate-400 hover:text-slate-700 font-black" aria-label="關閉">✕</button>
             </div>
             <div class="text-xs text-slate-600 space-y-2.5 leading-relaxed">
-                <p><strong>1. 不收集個人敏感資料：</strong>《偷偷變強中 1.0》完全免註冊，不要求也不會收集你的真實姓名、學校班級、手機號碼或電子郵件。建議使用可愛代號當作暱稱。</p>
+                <p><strong>1. 不收集個人敏感資料：</strong>《偷偷變強中》完全免註冊，不要求也不會收集你的真實姓名、學校班級、手機號碼或電子郵件。建議使用可愛代號當作暱稱。</p>
                 <p><strong>2. 資料儲存方式：</strong>你的每日任務、考試行事曆、段考成績與商店金幣預設全部儲存在你自己的瀏覽器本機（<code>localStorage</code>）中，不會自動上傳至外部伺服器。</p>
                 <p><strong>3. 備份碼安全：</strong>離線完整備份碼僅供你本人換手機或轉移進度使用，請存放於私人記事本、切勿公開分享。</p>
                 <p><strong>4. 匿名流量統計：</strong>本站僅透過無 Cookie 之匿名統計了解整體使用人次與來源，以持續免費維護工具，絕不販售任何資料。</p>
@@ -1236,26 +1232,6 @@
         const STATS_LOCAL_KEY = 'secret_levelup_v1_local_stats';
 
         const TRACK_CONFIG = {
-            elementary: {
-                label: '🖍️ 國小組',
-                grades: ['小一', '小二', '小三', '小四', '小五', '小六'],
-                defaultGrade: '小六',
-                officialExams: [
-                    { id: 'off_elem_mid_115_2', name: '115下 國小期中考（可自訂日期）', date: '2027-04-15', type: 'official', scope: '國語・數學・英文・自然・社會（可至考試行事曆修改為各校實際日期）' },
-                    { id: 'off_elem_fin_115_2', name: '115下 國小期末考／畢業考', date: '2027-06-17', type: 'official', scope: '國語・數學・英文・自然・社會（全學期總複習）' }
-                ],
-                subjects: [
-                    { id: 'zh', name: '國語', icon: '📖', color: 'rose' },
-                    { id: 'math', name: '數學', icon: '🔢', color: 'indigo' },
-                    { id: 'en', name: '英文', icon: '🔤', color: 'sky' },
-                    { id: 'sci', name: '自然', icon: '🌱', color: 'emerald' },
-                    { id: 'soc', name: '社會', icon: '🗺️', color: 'amber' },
-                    { id: 'hw', name: '學校作業', icon: '📝', color: 'purple' },
-                    { id: 'read', name: '課外閱讀', icon: '📚', color: 'teal' },
-                    { id: 'write', name: '日記／作文', icon: '✍️', color: 'pink' },
-                    { id: 'talent', name: '背單字／才藝', icon: '🎵', color: 'cyan' }
-                ]
-            },
             junior: {
                 label: '🎒 國中組',
                 grades: ['國一', '國二', '國三'],
@@ -1437,7 +1413,6 @@
         // 3. 主題系統與檔案自動推薦邏輯
         // ==========================================
         function recommendThemeFor(track, grade, avatar) {
-            if (track === 'elementary') return 'cream';
             if (['👾', '🤖', '🥷'].includes(avatar) || (track === 'senior' && grade === '高三')) return 'cyber';
             if (['🐰', '🐱', '🐼'].includes(avatar) || (track === 'junior' && grade === '國三')) return 'cream';
             if (['🦊', '🦁', '🧙'].includes(avatar) || track === 'vocational') return 'retro';
@@ -1493,7 +1468,7 @@
         }
 
         function renderOnboardingControls() {
-            ['elementary', 'junior', 'senior', 'vocational'].forEach(t => {
+            ['junior', 'senior', 'vocational'].forEach(t => {
                 const btn = document.getElementById(`track-btn-${t}`);
                 if (!btn) return;
                 if (modalTemp.track === t) {
@@ -1573,6 +1548,11 @@
             closeModal('onboarding-modal');
             renderAll();
             playBeep('levelup');
+            window.trackGAEvent && window.trackGAEvent('onboarding_complete', {
+                track: state.profile.track,
+                grade: state.profile.grade,
+                theme: state.profile.theme
+            });
             showToast(`🎉 歡迎 ${state.profile.name}！已自動匯入 116 官方大考日程！`);
         }
 
@@ -1850,6 +1830,10 @@
                 playBeep('done');
                 grantReward(xp, coins, btnEl);
                 checkDailyAllClear();
+                window.trackGAEvent && window.trackGAEvent('task_complete', {
+                    difficulty: t.difficulty || 'normal',
+                    study_type: t.studyType || 'study'
+                });
             } else {
                 state.rpg.totalCompletedTasks = Math.max(0, state.rpg.totalCompletedTasks - 1);
                 saveState();
@@ -2266,19 +2250,18 @@
             grantReward(earnedXp, earnedCoins);
             renderWeeklyChart();
             playBeep('levelup');
+            window.trackGAEvent && window.trackGAEvent('pomodoro_complete', {
+                minutes: mins,
+                subject: subName
+            });
             showToast(`🎉 完成「${subName}」專注 ${mins} 分鐘！獲得 +${earnedXp} XP、+${earnedCoins} 🪙！`);
         }
 
-        // ==========================================
-        // 高音質立體聲 Web Audio 離線專注音訊引擎 v2.0
-        // （立體聲無縫交叉淡入淡出、真實雨滴包絡、海浪起伏 LFO、深夜讀書電鋼琴）
-        // ==========================================
+        // Web Audio 免網路白噪音合成器（強化手機喇叭音量與 iOS 音訊解鎖）
         let ambientCtx = null;
-        let ambientNodes = [];
-        let ambientTimers = [];
-        let ambientMasterGain = null;
+        let ambientSource = null;
+        let ambientGain = null;
         let ambientFallbackAudio = null;
-        let currentAmbientType = 'off';
 
         function unlockMobileAudioContext(ctx) {
             try {
@@ -2291,190 +2274,9 @@
             } catch (e) {}
         }
 
-        function stopAmbientNodes() {
-            ambientTimers.forEach(id => clearInterval(id));
-            ambientTimers = [];
-            const prevGain = ambientMasterGain;
-            const prevNodes = ambientNodes.slice();
-            ambientNodes = [];
-            ambientMasterGain = null;
-
-            if (prevGain && ambientCtx) {
-                try {
-                    const now = ambientCtx.currentTime;
-                    prevGain.gain.cancelScheduledValues(now);
-                    prevGain.gain.setValueAtTime(prevGain.gain.value, now);
-                    prevGain.gain.linearRampToValueAtTime(0.0001, now + 0.22);
-                    setTimeout(() => {
-                        prevNodes.forEach(n => {
-                            try { if (typeof n.stop === 'function') n.stop(); } catch (e) {}
-                            try { if (typeof n.disconnect === 'function') n.disconnect(); } catch (e) {}
-                        });
-                    }, 260);
-                } catch (e) {
-                    prevNodes.forEach(n => {
-                        try { if (typeof n.stop === 'function') n.stop(); } catch (err) {}
-                        try { if (typeof n.disconnect === 'function') n.disconnect(); } catch (err) {}
-                    });
-                }
-            } else {
-                prevNodes.forEach(n => {
-                    try { if (typeof n.stop === 'function') n.stop(); } catch (e) {}
-                    try { if (typeof n.disconnect === 'function') n.disconnect(); } catch (e) {}
-                });
-            }
-
-            if (ambientFallbackAudio) {
-                try { ambientFallbackAudio.pause(); } catch (e) {}
-                ambientFallbackAudio = null;
-            }
-        }
-
-        // 產生無縫循環的立體聲高品質雜訊 Buffer（7 階 Paul Kellet 粉紅噪／溫潤棕噪）
-        function createSeamlessStereoNoiseBuffer(ctx, seconds, mode) {
-            const sr = ctx.sampleRate;
-            const len = Math.floor(sr * seconds);
-            const fadeLen = Math.floor(sr * 1.2); // 1.2 秒首尾交叉淡化，徹底消除接縫爆音
-            const buffer = ctx.createBuffer(2, len, sr);
-
-            for (let ch = 0; ch < 2; ch++) {
-                const raw = new Float32Array(len + fadeLen);
-                let b0 = 0, b1 = 0, b2 = 0, b3 = 0, b4 = 0, b5 = 0, b6 = 0;
-                let brown = 0;
-
-                for (let i = 0; i < raw.length; i++) {
-                    const w = Math.random() * 2 - 1;
-                    b0 = 0.99886 * b0 + w * 0.0555179;
-                    b1 = 0.99332 * b1 + w * 0.0750759;
-                    b2 = 0.96900 * b2 + w * 0.1538520;
-                    b3 = 0.86650 * b3 + w * 0.3104856;
-                    b4 = 0.55000 * b4 + w * 0.5329522;
-                    b5 = -0.7616 * b5 - w * 0.0168980;
-                    const pink = (b0 + b1 + b2 + b3 + b4 + b5 + b6 + w * 0.5362) * 0.095;
-                    b6 = w * 0.115926;
-
-                    brown = (brown + 0.024 * w) / 1.024;
-                    const brownNorm = brown * 2.8;
-
-                    if (mode === 'ocean') {
-                        raw[i] = Math.max(-1, Math.min(1, brownNorm * 0.68 + pink * 0.42));
-                    } else if (mode === 'rain') {
-                        raw[i] = Math.max(-1, Math.min(1, pink * 0.78 + brownNorm * 0.25));
-                    } else {
-                        // 柔和黑膠暖底噪
-                        raw[i] = Math.max(-1, Math.min(1, pink * 0.32 + brownNorm * 0.18));
-                    }
-                }
-
-                // 若為雨聲，疊加平滑指數衰減的真實立體聲雨滴聲（非刺耳單點爆音）
-                if (mode === 'rain') {
-                    const numDrops = Math.floor(seconds * 16);
-                    for (let d = 0; d < numDrops; d++) {
-                        const start = Math.floor(Math.random() * (len - 4000));
-                        const dropLen = Math.floor(sr * (0.015 + Math.random() * 0.035));
-                        const freq = 900 + Math.random() * 2200;
-                        const amp = 0.035 + Math.random() * 0.065;
-                        for (let j = 0; j < dropLen && (start + j) < raw.length; j++) {
-                            const env = Math.exp(-j / (dropLen * 0.22));
-                            const tone = Math.sin((2 * Math.PI * freq * j) / sr) * 0.5 + (Math.random() * 2 - 1) * 0.5;
-                            raw[start + j] = Math.max(-1, Math.min(1, raw[start + j] + tone * env * amp));
-                        }
-                    }
-                }
-
-                // 首尾平滑交叉淡化（Equal-Power Crossfade）
-                const out = buffer.getChannelData(ch);
-                for (let i = 0; i < len; i++) {
-                    if (i < fadeLen) {
-                        const t = i / fadeLen;
-                        const fadeIn = Math.sin(t * Math.PI * 0.5);
-                        const fadeOut = Math.cos(t * Math.PI * 0.5);
-                        out[i] = raw[i] * fadeIn + raw[len + i] * fadeOut;
-                    } else {
-                        out[i] = raw[i];
-                    }
-                }
-            }
-            return buffer;
-        }
-
-        // 深夜讀書暖色電鋼琴和弦循環（Fmaj7 -> Em7 -> Dm7 -> Cmaj7）
-        function startLofiStudyChords(ctx, masterGain) {
-            const chords = [
-                [174.61, 220.00, 261.63, 329.63, 392.00], // Fmaj9
-                [164.81, 196.00, 246.94, 293.66, 392.00], // Em7
-                [146.83, 174.61, 220.00, 261.63, 329.63], // Dm9
-                [130.81, 196.00, 246.94, 293.66, 329.63]  // Cmaj9
-            ];
-            let chordIdx = 0;
-
-            const chordFilter = ctx.createBiquadFilter();
-            chordFilter.type = 'lowpass';
-            chordFilter.frequency.value = 1050;
-            chordFilter.Q.value = 0.7;
-
-            const chordBus = ctx.createGain();
-            chordBus.gain.value = 0.55;
-            chordFilter.connect(chordBus);
-            chordBus.connect(masterGain);
-            ambientNodes.push(chordFilter, chordBus);
-
-            const playChord = () => {
-                if (currentAmbientType !== 'lofi' || !ambientCtx) return;
-                const notes = chords[chordIdx % chords.length];
-                chordIdx++;
-                const now = ctx.currentTime;
-
-                notes.forEach((freq, idx) => {
-                    const osc = ctx.createOscillator();
-                    const subOsc = ctx.createOscillator();
-                    const noteGain = ctx.createGain();
-                    const panner = ctx.createStereoPanner ? ctx.createStereoPanner() : null;
-
-                    // 溫潤電鋼琴音色：正弦主音 + 微弱泛音三角波
-                    osc.type = 'sine';
-                    osc.frequency.value = freq;
-                    subOsc.type = 'triangle';
-                    subOsc.frequency.value = freq * 2;
-                    subOsc.detune.value = (idx % 2 === 0 ? 4 : -4);
-
-                    const subGain = ctx.createGain();
-                    subGain.gain.value = 0.08;
-
-                    const onset = now + idx * 0.055; // 輕柔琶音錯開
-                    const peak = idx === 0 ? 0.14 : 0.085;
-                    noteGain.gain.setValueAtTime(0.0001, onset);
-                    noteGain.gain.linearRampToValueAtTime(peak, onset + 0.18);
-                    noteGain.gain.exponentialRampToValueAtTime(peak * 0.45, onset + 1.8);
-                    noteGain.gain.exponentialRampToValueAtTime(0.0001, onset + 4.4);
-
-                    osc.connect(noteGain);
-                    subOsc.connect(subGain);
-                    subGain.connect(noteGain);
-
-                    if (panner) {
-                        panner.pan.value = (idx - 2) * 0.22;
-                        noteGain.connect(panner);
-                        panner.connect(chordFilter);
-                    } else {
-                        noteGain.connect(chordFilter);
-                    }
-
-                    osc.start(onset);
-                    subOsc.start(onset);
-                    osc.stop(onset + 4.5);
-                    subOsc.stop(onset + 4.5);
-                });
-            };
-
-            playChord();
-            const timerId = setInterval(playChord, 4600);
-            ambientTimers.push(timerId);
-        }
-
         function buildWavDataUrl(type) {
             const sampleRate = 22050;
-            const numSamples = sampleRate * 4;
+            const numSamples = sampleRate * 3;
             const buffer = new ArrayBuffer(44 + numSamples * 2);
             const view = new DataView(buffer);
             const writeStr = (off, str) => { for (let i = 0; i < str.length; i++) view.setUint8(off + i, str.charCodeAt(i)); };
@@ -2498,10 +2300,12 @@
                 b0 = 0.997 * b0 + white * 0.029;
                 b1 = 0.985 * b1 + white * 0.032;
                 b2 = 0.950 * b2 + white * 0.048;
-                const swell = type === 'pink' ? (0.65 + 0.35 * Math.sin((2 * Math.PI * i) / numSamples)) : 1;
-                const sample = (b0 + b1 + b2 + white * (type === 'rain' ? 0.08 : 0.03)) * swell;
-                lastOut = lastOut * 0.78 + sample * 0.22;
-                const clamped = Math.max(-1, Math.min(1, lastOut * 1.25));
+                let sample = (b0 + b1 + b2 + white * (type === 'rain' ? 0.14 : 0.05));
+                if (type === 'rain' && Math.random() < 0.0025) {
+                    sample += (Math.random() * 2 - 1) * 0.45; // 模擬清脆雨滴聲
+                }
+                lastOut = lastOut * 0.72 + sample * 0.28;
+                const clamped = Math.max(-1, Math.min(1, lastOut * 1.35));
                 view.setInt16(44 + i * 2, clamped * 32767, true);
             }
             const bytes = new Uint8Array(buffer);
@@ -2511,16 +2315,22 @@
         }
 
         function setAmbientSound(type) {
-            currentAmbientType = type;
-            ['off', 'rain', 'pink', 'lofi'].forEach(k => {
+            ['off', 'rain', 'pink'].forEach(k => {
                 const btn = document.getElementById(`btn-amb-${k}`);
                 if (!btn) return;
                 btn.className = type === k
-                    ? 'px-3.5 py-2 rounded-xl bg-indigo-600 text-white text-xs font-black transition shadow-sm'
+                    ? 'px-3.5 py-2 rounded-xl bg-indigo-600 text-white text-xs font-black transition'
                     : 'px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-black transition';
             });
 
-            stopAmbientNodes();
+            if (ambientSource) {
+                try { ambientSource.stop(); } catch (e) {}
+                ambientSource = null;
+            }
+            if (ambientFallbackAudio) {
+                try { ambientFallbackAudio.pause(); } catch (e) {}
+                ambientFallbackAudio = null;
+            }
 
             const volWrap = document.getElementById('ambient-volume-wrap');
             if (type === 'off') {
@@ -2536,104 +2346,39 @@
                 if (!ambientCtx) ambientCtx = new AudioCtx();
                 unlockMobileAudioContext(ambientCtx);
 
-                const now = ambientCtx.currentTime;
-                const master = ambientCtx.createGain();
-                master.gain.setValueAtTime(0.0001, now);
-                master.gain.linearRampToValueAtTime(sliderVal, now + 0.55); // 平滑淡入無爆音
-                master.connect(ambientCtx.destination);
-                ambientMasterGain = master;
-                ambientNodes.push(master);
-
-                if (type === 'rain') {
-                    // 立體聲 10 秒無縫療癒細雨 + 微風濾波緩慢呼吸
-                    const rainBuf = createSeamlessStereoNoiseBuffer(ambientCtx, 10, 'rain');
-                    const src = ambientCtx.createBufferSource();
-                    src.buffer = rainBuf;
-                    src.loop = true;
-
-                    const hp = ambientCtx.createBiquadFilter();
-                    hp.type = 'highpass';
-                    hp.frequency.value = 110;
-
-                    const lp = ambientCtx.createBiquadFilter();
-                    lp.type = 'lowpass';
-                    lp.frequency.value = 2100;
-                    lp.Q.value = 0.5;
-
-                    // 慢速微風 LFO 讓雨勢有自然起伏
-                    const lfo = ambientCtx.createOscillator();
-                    lfo.type = 'sine';
-                    lfo.frequency.value = 0.08;
-                    const lfoGain = ambientCtx.createGain();
-                    lfoGain.gain.value = 420;
-                    lfo.connect(lfoGain);
-                    lfoGain.connect(lp.frequency);
-
-                    src.connect(hp);
-                    hp.connect(lp);
-                    lp.connect(master);
-                    src.start(now);
-                    lfo.start(now);
-                    ambientNodes.push(src, hp, lp, lfo, lfoGain);
-                    showToast('🌧️ 立體聲療癒細雨播放中（若無聲請確認手機未開靜音模式）');
-                } else if (type === 'pink') {
-                    // 立體聲 12 秒溫柔海浪（棕噪＋粉紅噪 + 雙重潮汐起伏 LFO）
-                    const oceanBuf = createSeamlessStereoNoiseBuffer(ambientCtx, 12, 'ocean');
-                    const src = ambientCtx.createBufferSource();
-                    src.buffer = oceanBuf;
-                    src.loop = true;
-
-                    const lp = ambientCtx.createBiquadFilter();
-                    lp.type = 'lowpass';
-                    lp.frequency.value = 580;
-                    lp.Q.value = 0.65;
-
-                    const waveGain = ambientCtx.createGain();
-                    waveGain.gain.value = 0.72;
-
-                    // 潮汐頻率起伏（約 9 秒一次溫柔浪潮）
-                    const waveLfo = ambientCtx.createOscillator();
-                    waveLfo.type = 'sine';
-                    waveLfo.frequency.value = 0.11;
-                    const waveFreqDepth = ambientCtx.createGain();
-                    waveFreqDepth.gain.value = 340;
-                    const waveAmpDepth = ambientCtx.createGain();
-                    waveAmpDepth.gain.value = 0.28;
-
-                    waveLfo.connect(waveFreqDepth);
-                    waveFreqDepth.connect(lp.frequency);
-                    waveLfo.connect(waveAmpDepth);
-                    waveAmpDepth.connect(waveGain.gain);
-
-                    src.connect(lp);
-                    lp.connect(waveGain);
-                    waveGain.connect(master);
-                    src.start(now);
-                    waveLfo.start(now);
-                    ambientNodes.push(src, lp, waveGain, waveLfo, waveFreqDepth, waveAmpDepth);
-                    showToast('🌊 立體聲溫柔海浪播放中（戴耳機更有空間感）');
-                } else if (type === 'lofi') {
-                    // 深夜讀書鋼琴：柔和黑膠暖底噪 + 電鋼琴和弦進行
-                    const vinylBuf = createSeamlessStereoNoiseBuffer(ambientCtx, 8, 'vinyl');
-                    const vinylSrc = ambientCtx.createBufferSource();
-                    vinylSrc.buffer = vinylBuf;
-                    vinylSrc.loop = true;
-
-                    const vinylLp = ambientCtx.createBiquadFilter();
-                    vinylLp.type = 'lowpass';
-                    vinylLp.frequency.value = 950;
-                    const vinylGain = ambientCtx.createGain();
-                    vinylGain.gain.value = 0.18;
-
-                    vinylSrc.connect(vinylLp);
-                    vinylLp.connect(vinylGain);
-                    vinylGain.connect(master);
-                    vinylSrc.start(now);
-                    ambientNodes.push(vinylSrc, vinylLp, vinylGain);
-
-                    startLofiStudyChords(ambientCtx, master);
-                    showToast('🎹 深夜讀書鋼琴播放中（溫潤和弦＋柔和氛圍底噪）');
+                const bufferSize = ambientCtx.sampleRate * 3;
+                const buffer = ambientCtx.createBuffer(1, bufferSize, ambientCtx.sampleRate);
+                const data = buffer.getChannelData(0);
+                let b0 = 0, b1 = 0, b2 = 0;
+                for (let i = 0; i < bufferSize; i++) {
+                    const white = Math.random() * 2 - 1;
+                    b0 = 0.997 * b0 + white * 0.029;
+                    b1 = 0.985 * b1 + white * 0.032;
+                    b2 = 0.950 * b2 + white * 0.048;
+                    let sig = (b0 + b1 + b2 + white * (type === 'rain' ? 0.14 : 0.05));
+                    if (type === 'rain' && Math.random() < 0.0025) {
+                        sig += (Math.random() * 2 - 1) * 0.45;
+                    }
+                    data[i] = Math.max(-1, Math.min(1, sig * 1.4));
                 }
+
+                const src = ambientCtx.createBufferSource();
+                src.buffer = buffer;
+                src.loop = true;
+
+                const filter = ambientCtx.createBiquadFilter();
+                filter.type = 'lowpass';
+                filter.frequency.value = type === 'rain' ? 2400 : 1200;
+
+                ambientGain = ambientCtx.createGain();
+                ambientGain.gain.value = sliderVal;
+
+                src.connect(filter);
+                filter.connect(ambientGain);
+                ambientGain.connect(ambientCtx.destination);
+                src.start(0);
+                ambientSource = src;
+                showToast(type === 'rain' ? '🌧️ 雨聲白噪音播放中（若無聲請確認手機未開靜音模式）' : '🌊 柔和粉紅雜訊播放中');
             } catch (e) {
                 try {
                     const audio = new Audio(buildWavDataUrl(type));
@@ -2646,11 +2391,9 @@
         }
 
         function setAmbientVolume(val) {
-            const v = Math.max(0.05, Math.min(1, parseFloat(val) || 0.65));
-            if (ambientMasterGain && ambientCtx) {
-                ambientMasterGain.gain.setTargetAtTime(v, ambientCtx.currentTime, 0.04);
-            }
-            if (ambientFallbackAudio) ambientFallbackAudio.volume = v;
+            const v = parseFloat(val);
+            if (ambientGain) ambientGain.gain.value = v;
+            if (ambientFallbackAudio) ambientFallbackAudio.volume = Math.min(1, Math.max(0, v));
         }
 
         // ==========================================
@@ -2738,7 +2481,7 @@
             const base = (window.location.protocol === 'http:' || window.location.protocol === 'https:')
                 ? (window.location.origin + window.location.pathname)
                 : 'https://studylevelup.com/';
-            copyTextToClipboard(`🤫 推薦你這個免費無廣告的讀書計畫網頁《偷偷變強中 1.0》，一起偷偷刷等拚大考！\n傳送門：${base}`, '📩 已複製網站分享連結！快傳給同學一起偷偷變強！');
+            copyTextToClipboard(`🤫 推薦你這個免費無廣告的讀書計畫網頁《偷偷變強中》，一起偷偷刷等拚大考！\n傳送門：${base}`, '📩 已複製網站分享連結！快傳給同學一起偷偷變強！');
         }
 
         function leaveSquad() {
@@ -2975,7 +2718,7 @@
             ctx.fillStyle = pal.accent;
             ctx.font = '900 42px "Noto Sans TC", sans-serif';
             ctx.textAlign = 'center';
-            ctx.fillText('🤫 偷偷變強中 1.0・今日打卡戰報', W / 2, 195);
+            ctx.fillText('🤫 偷偷變強中・今日打卡戰報', W / 2, 195);
 
             ctx.fillStyle = pal.sub;
             ctx.font = '700 32px "Noto Sans TC", sans-serif';
@@ -3042,7 +2785,7 @@
 
             ctx.fillStyle = pal.accent;
             ctx.font = '900 28px "Inter", "Noto Sans TC", sans-serif';
-            ctx.fillText('免費國小・國高中讀書計畫 • 偷偷變強中 1.0', W / 2, 1210);
+            ctx.fillText('免費國高中讀書計畫 • 偷偷變強中', W / 2, 1210);
 
             const previewImg = document.getElementById('report-card-preview-img');
             if (previewImg) {
@@ -3083,6 +2826,7 @@
                     const file = dataUrlToPngFile(dataUrl, filename);
                     if (!navigator.canShare || navigator.canShare({ files: [file] })) {
                         await navigator.share({ files: [file] });
+                        window.trackGAEvent && window.trackGAEvent('share_report_card', { method: 'web_share' });
                         showToast('📸 已開啟系統分享！可點「儲存影像」或直接發限動！');
                         return;
                     }
@@ -3100,6 +2844,7 @@
             a.download = `偷偷變強中_${selectedDate}.png`;
             a.href = canvas.toDataURL('image/png');
             a.click();
+            window.trackGAEvent && window.trackGAEvent('share_report_card', { method: 'download' });
             showToast('📸 打卡圖卡已下載！快去發限動或 Threads 吧！');
         }
 
@@ -3109,7 +2854,7 @@
             const mainName = document.getElementById('main-exam-name').textContent;
             const mainDays = document.getElementById('main-countdown-days').textContent;
             const lines = list.map(t => `${t.done ? '✅' : '⬜'} ${t.subjectName}${t.note ? '：' + t.note : ''}`).join('\n');
-            const text = `🤫 《偷偷變強中 1.0》今日戰報 (${selectedDate})\n👤 ${state.profile.avatar} ${state.profile.name} (${state.profile.grade}・Lv.${state.rpg.level})\n⏳ 距離 ${mainName} 倒數 ${mainDays} 天\n📊 今日進度：${done.length}/${list.length} 完成｜🔥 連勝 ${state.rpg.streak} 天\n\n${lines || '（今日尚未新增任務）'}`;
+            const text = `🤫 《偷偷變強中》今日戰報 (${selectedDate})\n👤 ${state.profile.avatar} ${state.profile.name} (${state.profile.grade}・Lv.${state.rpg.level})\n⏳ 距離 ${mainName} 倒數 ${mainDays} 天\n📊 今日進度：${done.length}/${list.length} 完成｜🔥 連勝 ${state.rpg.streak} 天\n\n${lines || '（今日尚未新增任務）'}`;
             copyTextToClipboard(text, '📋 已複製今日 LINE 戰報！可直接貼給家長或老師！');
         }
 
@@ -3222,7 +2967,7 @@
                 const utm = (params.get('utm_source') || '').toLowerCase();
                 const ref = (document.referrer || '').toLowerCase();
                 let source = 'direct';
-                if (utm.includes('threads') || ref.includes('threads.net')) source = 'threads';
+                if (utm.includes('threads') || ref.includes('threads.')) source = 'threads';
                 else if (utm.includes('ig') || ref.includes('instagram')) source = 'instagram';
                 else if (utm.includes('line') || ref.includes('line.me')) source = 'line';
                 else if (ref) source = 'other';
@@ -3235,6 +2980,10 @@
                     const today = getTodayStr();
                     stats.byDate[today] = (stats.byDate[today] || 0) + 1;
                     localStorage.setItem(STATS_LOCAL_KEY, JSON.stringify(stats));
+                    window.trackGAEvent && window.trackGAEvent('visit_source', {
+                        source: source,
+                        in_app_browser: /Threads|Instagram|FBAN|FBAV|Line/i.test(navigator.userAgent || '')
+                    });
                 }
 
                 if (params.get('stats') === '1') {
@@ -3482,5 +3231,5 @@
     <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "YOUR_CLOUDFLARE_ANALYTICS_TOKEN"}'></script>
     -->
     <!-- ========================================================================= -->
-<!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "cdaeb46b54db4ca7a3699ac24ea8e715"}'></script><!-- Cloudflare Pages Analytics --></body>
+</body>
 </html>

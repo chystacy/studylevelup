@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://studylevelup.com/sitemap.xml
+Sitemap: https://study.studylevelup.com/sitemap.xml
